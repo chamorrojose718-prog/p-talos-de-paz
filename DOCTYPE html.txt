@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pétalos de Paz</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#fff6f9;
+color:#333;
+}
+
+header{
+background:#000;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+header h1{
+font-size:40px;
+margin:10px;
+}
+
+nav{
+background:#ffc0d6;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+margin:15px;
+text-decoration:none;
+color:#000;
+font-weight:bold;
+}
+
+section{
+padding:40px;
+text-align:center;
+}
+
+.galeria{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.galeria img{
+width:250px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.precios{
+background:white;
+padding:30px;
+border-radius:10px;
+display:inline-block;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:40px;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Pétalos de Paz</h1>
+<p>Calma hecha a mano</p>
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#productos">Productos</a>
+<a href="#precios">Precios</a>
+<a href="#horarios">Horarios</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+<h2>Bienvenido</h2>
+<p>Flores artesanales hechas con limpia pipas. Un detalle único que nunca se marchita.</p>
+</section>
+
+<section id="nosotros">
+
+<h2>¿Quiénes somos?</h2>
+
+<p>
+En <b>Pétalos de Paz</b>, nos dedicamos a la creación artesanal de flores utilizando limpia pipas.
+Cada pieza es elaborada con paciencia y dedicación para transmitir serenidad y alegría.
+</p>
+
+<h3>Nuestra misión</h3>
+
+<p>
+Llevar un detalle de calma y belleza eterna a los hogares de nuestros clientes,
+ofreciendo flores hechas a mano que respiran paz y originalidad.
+</p>
+
+</section>
+
+<section id="productos">
+
+<h2>Nuestros Ramos</h2>
+
+<div class="galeria">
+
+<img src="imagenes/ramo1.jpg">
+<img src="imagenes/ramo2.jpg">
+<img src="imagenes/ramo3.jpg">
+<img src="imagenes/ramo4.jpg">
+<img src="imagenes/ramo5.jpg">
+<img src="imagenes/ramo6.jpg">
+<img src="imagenes/ramo7.jpg">
+<img src="imagenes/ramo8.jpg">
+
+</div>
+
+</section>
+
+<section id="precios">
+
+<h2>Precios</h2>
+
+<div class="precios">
+
+<p><b>Ramos sencillos:</b></p>
+
+<p>Desde <b>$20.000 COP</b></p>
+
+<p>El precio puede variar dependiendo de:</p>
+
+<ul>
+<li>Diseño del ramo</li>
+<li>Cantidad de flores</li>
+<li>Decoración</li>
+<li>Papel de envoltura</li>
+</ul>
+
+</div>
+
+</section>
+
+<section id="horarios">
+
+<h2>Horarios</h2>
+
+<p>Lunes: 4:40 pm - 9:50 pm</p>
+<p>Martes: 2:00 pm - 9:50 pm</p>
+<p>Miércoles: 4:00 pm - 9:50 pm</p>
+<p>Jueves: 2:00 pm - 9:50 pm</p>
+<p>Viernes: 2:00 pm - 9:50 pm</p>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<p> El Carmen de Bolívar</p>
+<p>Hacemos domicilios</p>
+<p> WhatsApp: 3233173293</p>
+
+</section>
+
+<a class="whatsapp" href="https://wa.me/573233173293" target="_blank">
+Pedir por WhatsApp
+</a>
+
+<footer>
+
+<p>© 2026 Pétalos de Paz</p>
+<p>Flores artesanales hechas con limpia pipas</p>
+
+</footer>
+
+</body>
+</html>
